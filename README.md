@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Somil Jain 👋
 
-<!--
-**SOMilJAIn12/SOMilJAIn12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Machine Learning & Data Science Enthusiast
 
-Here are some ideas to get you started:
+## Skills
+Python • Scikit-learn • TensorFlow • FastAPI • Docker
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+- Academic Performance Forecasting System using MLOps
+- Intelligent Phishing Detection System
+- Customer Churn Prediction
+
+## Connect
+LinkedIn
+Email
