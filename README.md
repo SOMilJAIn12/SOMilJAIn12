@@ -22,29 +22,6 @@ I am a B.Tech (Industrial Internet of Things) student passionate about Machine L
 
 ---
 
-## 📌 Featured Projects
-
-### Academic Performance Forecasting System using MLOps
-
-* Developed and deployed an end-to-end ML application for academic performance prediction.
-* Built data ingestion, preprocessing, training, and prediction pipelines.
-* Implemented modular architecture, logging, and exception handling.
-* Created a web interface for real-time predictions.
-
-### Intelligent Phishing Detection System (In Progress)
-
-* Building an end-to-end ML pipeline for phishing website detection.
-* Implementing data validation, drift detection, and feature engineering.
-* Working on model deployment and API integration.
-
-### Deep Learning-Based Customer Churn Prediction
-
-* Developed an ANN model using TensorFlow/Keras.
-* Performed data preprocessing and feature engineering.
-* Evaluated performance using accuracy, precision, and recall metrics.
-
----
-
 ## 🎯 Current Focus
 
 * Machine Learning Engineering
