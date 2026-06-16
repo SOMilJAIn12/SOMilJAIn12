@@ -34,7 +34,7 @@ I am a B.Tech (Industrial Internet of Things) student passionate about Machine L
 
 ## 📫 Connect With Me
 
-* LinkedIn: linkedin.com/in/your-linkedin
+* LinkedIn: [linkedin.com/in/your-linkedin](https://www.linkedin.com/in/somil-jain-b28aa8315/)
 * GitHub: github.com/SOMilJAIn12
 * Email: [sj.somiljain2006@gmail.com](mailto:sj.somiljain2006@gmail.com)
 
